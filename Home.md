@@ -48,7 +48,7 @@ https://github.com/FinalProject418/finalproject/blob/master/image3.png
 https://github.com/FinalProject418/finalproject/blob/master/image1.jpg
 
 **Use case diagram for hospital & logical data model**
-https://github.com/FinalProject418/finalproject/blob/master/image3.png
+https://github.com/FinalProject418/finalproject/blob/master/image2.jpg
 
 **Physical data model & high level design**
 https://github.com/FinalProject418/finalproject/blob/master/image9.jpg
