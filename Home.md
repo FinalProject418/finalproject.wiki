@@ -1,6 +1,7 @@
 Welcome to the finalproject wiki!
 
 **March 5th meeting**
+https://github.com/FinalProject418/finalproject/wiki
 
 Finalize UI ideas/ sketches/ code should be complete by March 24th.
 
